@@ -254,7 +254,7 @@ Content-Type: application/json
 Authorization: <jwttoken>
 ```
 
-Takes username as path variable.
+Takes **username** as path variable.
 
 Returns success on successful friend addition.
 
