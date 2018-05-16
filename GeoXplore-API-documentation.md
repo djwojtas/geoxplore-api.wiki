@@ -128,7 +128,7 @@ Returns user chest list from actual day. Single chest contains chest id, longitu
 ]
 ```
 
-### /user/my-statictics
+### GET /user/my-statictics
 
 Requied headers:
 
@@ -149,9 +149,118 @@ Returns user statistics containing username, exp, level, exp precentage to next 
 }
 ```
 
-### /user/open-chest/{id}
-### /user/get-home
+### POST /user/open-chest/{id}
 
-### /community/ranking
-### /community/get-friends
-### /community/add-friend/{username}
+Requied headers:
+
+```
+Content-Type: application/json
+Authorization: <jwttoken>
+```
+
+Takes chest **id** as path parameter.
+
+`/user/open-chest/34`
+
+Returns exp gained from chest.
+
+```json
+{
+  "expGained": 50
+}
+```
+
+### GET /user/get-home
+
+Requied headers:
+
+```
+Content-Type: application/json
+Authorization: <jwttoken>
+```
+
+Returns last set home location.
+
+```json
+{
+  "longitude": "1000.0",
+  "latitude": "1000.0"
+}
+```
+
+### GET /community/ranking
+
+Requied headers:
+
+```
+Content-Type: application/json
+Authorization: <jwttoken>
+```
+
+Returns all user list with usernames, levels and number of opened chests.
+
+```json
+[
+  {
+     "username": "qqqq",
+     "level": 1,
+     "openedChests": 33
+  },
+  {
+    "username": "wwww",
+    "level": 1,
+    "openedChests": 0
+  },
+  {
+    "username": "epyepy123",
+    "level": 1,
+    "openedChests": 28
+  }
+]
+```
+
+### GET /community/get-friends
+
+Requied headers:
+
+```
+Content-Type: application/json
+Authorization: <jwttoken>
+```
+
+Returns friend list.
+
+```json
+[
+    {
+        "username": "rysiek",
+        "level": 2,
+        "openedChests": 2
+    },
+    {
+        "username": "alal",
+        "level": 4,
+        "openedChests": 46
+    }
+]
+```
+
+### POST /community/add-friend/{username}
+
+Requied headers:
+
+```
+Content-Type: application/json
+Authorization: <jwttoken>
+```
+
+Takes username as path variable.
+
+Returns success on successful friend addition.
+
+```json
+{
+  "message": "success"
+}
+```
+
