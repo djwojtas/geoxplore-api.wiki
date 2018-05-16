@@ -1,3 +1,5 @@
+## Public services
+
 ### /login
 
 Requied headers:
@@ -12,7 +14,7 @@ Takes username and password as parameters.
 {
   "username":"exampleusername",
   "password":"examplepassword"
-)
+}
 ```
 
 Returns token needed for any user-restricted service.
@@ -22,3 +24,11 @@ Returns token needed for any user-restricted service.
   "token":"token"
 }
 ```
+
+### /user-management/create-user
+
+## User services
+
+### /user/
+
+###  /community/
