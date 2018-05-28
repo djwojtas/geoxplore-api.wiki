@@ -89,42 +89,51 @@ Authorization: <jwttoken>
 ```
 
 Home location needs to be set first.
-Returns user chest list from actual day. Single chest contains chest id, longitude, latitude, date it was randomized and eventually found (can be null) and if chest was opened.
+Returns user chest list from actual day. Single chest contains chest id, longitude, latitude, date it was randomized and eventually found (can be null) and if chest was opened. It also contatins value of the chest - a numer from 1 to 4
+
+1. common
+2. rare
+3. epic
+4. legendary
 
 ```json
 [
-  {
-    "id": 29,
-    "longitude": 1000.0036437989069,
-    "latitude": 1000.0024638400686,
-    "dateCreated": "2018-05-16",
-    "dateFound": null,
-    "opened": false
-  },
-  {
-    "id": 30,
-    "longitude": 1000.005017396082,
-    "latitude": 1000.0047352560188,
-    "dateCreated": "2018-05-16",
-    "dateFound": null,
-    "opened": false
-  },
-  {
-    "id": 31,
-    "longitude": 999.9990882984281,
-    "latitude": 999.997941250678,
-    "dateCreated": "2018-05-16",
-    "dateFound": null,
-    "opened": false
-  },
-  {
-    "id": 32,
-    "longitude": 999.99976,
-    "latitude": 999.99976,
-    "dateCreated": "2018-05-16",
-    "dateFound": null,
-    "opened": false
-  }
+    {
+        "id": 9,
+        "longitude": 1199.998555311697,
+        "latitude": 1000.0019179812289,
+        "dateCreated": "2018-05-29",
+        "dateFound": null,
+        "opened": false,
+        "value": 1
+    },
+    {
+        "id": 10,
+        "longitude": 1200.0038486625235,
+        "latitude": 1000.0050317256711,
+        "dateCreated": "2018-05-29",
+        "dateFound": null,
+        "opened": false,
+        "value": 2
+    },
+    {
+        "id": 11,
+        "longitude": 1200.0054777858104,
+        "latitude": 1000.0005848907276,
+        "dateCreated": "2018-05-29",
+        "dateFound": null,
+        "opened": false,
+        "value": 3
+    },
+    {
+        "id": 12,
+        "longitude": 1199.99976,
+        "latitude": 999.99976,
+        "dateCreated": "2018-05-29",
+        "dateFound": null,
+        "opened": false,
+        "value": 4
+    }
 ]
 ```
 
