@@ -215,21 +215,24 @@ Returns all user list with usernames, levels and number of opened chests.
 
 ```json
 [
-  {
-     "username": "qqqq",
-     "level": 1,
-     "openedChests": 33
-  },
-  {
-    "username": "wwww",
-    "level": 1,
-    "openedChests": 0
-  },
-  {
-    "username": "epyepy123",
-    "level": 1,
-    "openedChests": 28
-  }
+    {
+        "username": "test2",
+        "level": 1,
+        "openedChests": 0,
+        "lastWeekChests": 0
+    },
+    {
+        "username": "test3",
+        "level": 2,
+        "openedChests": 3,
+        "lastWeekChests": 2
+    },
+    {
+        "username": "test",
+        "level": 12,
+        "openedChests": 8,
+        "lastWeekChests": 4
+    }
 ]
 ```
 
