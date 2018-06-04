@@ -150,11 +150,16 @@ Returns user statistics containing username, exp, level, exp precentage to next 
 
 ```json
 {
-  "username": "djwojtas",
-  "experience": 72,
-  "level": 2,
-  "toNextLevel": 3.149606299212598,
-  "openedChests": 3
+    "username": "test",
+    "experience": 566,
+    "level": 12,
+    "toNextLevel": 3.767123287671233,
+    "openedOverallChests": 8,
+    "openedOverallCommonChests": 2,
+    "openedOverallRareChests": 1,
+    "openedOverallEpicChests": 1,
+    "openedOverallLegendaryChests": 1,
+    "openedLastWeekChests": 4
 }
 ```
 
