@@ -155,8 +155,8 @@ Returns user statistics containing username, exp, level, exp precentage to next 
     "level": 12,
     "toNextLevel": 3.767123287671233,
     "friends": 1,
+    "openedOverallChests": 8,
     "chestStats": {
-        "openedOverallChests": 8,
         "openedOverallCommonChests": 2,
         "openedOverallRareChests": 1,
         "openedOverallEpicChests": 1,
