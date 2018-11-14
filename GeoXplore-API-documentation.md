@@ -25,7 +25,7 @@ Returns token needed for any user-restricted service.
 }
 ```
 
-### POST /user-management/create-user
+### POST /user-management/user/create
 
 Requied headers:
 
@@ -53,7 +53,7 @@ Returns success on successful user creation
 
 ## User services
 
-### POST /user/set-home
+### POST /user/home
 
 Requied headers:
 
@@ -137,7 +137,7 @@ Returns user chest list from actual day. Single chest contains chest id, longitu
 ]
 ```
 
-### GET /user/my-statictics
+### GET /user/statictics
 
 Requied headers:
 
@@ -166,7 +166,7 @@ Returns user statistics containing username, exp, level, exp precentage to next 
 }
 ```
 
-### POST /user/open-chest/{id}
+### POST /user/chest/open/{id}
 
 Requied headers:
 
@@ -177,7 +177,7 @@ Authorization: <jwttoken>
 
 Takes chest **id** as path parameter.
 
-`/user/open-chest/34`
+`/chest/open/34`
 
 Returns exp gained from chest.
 
@@ -187,7 +187,7 @@ Returns exp gained from chest.
 }
 ```
 
-### GET /user/get-home
+### GET /user/home
 
 Requied headers:
 
@@ -239,7 +239,7 @@ Returns all user list with usernames, levels and number of opened chests.
 ]
 ```
 
-### GET /community/get-friends
+### GET /community/friends
 
 Requied headers:
 
@@ -265,7 +265,7 @@ Returns friend list.
 ]
 ```
 
-### POST /community/add-friend/{username}
+### POST /community/friend/add/{username}
 
 Requied headers:
 
