@@ -53,6 +53,33 @@ Returns success on successful user creation
 
 ## User services
 
+
+### POST /user-management/password/change
+
+Requied headers:
+
+```
+Content-Type: application/json
+Authorization: <jwttoken>
+```
+
+Takes old and new password.
+
+```json
+{
+  "oldPassword":"password123",
+  "newPassword":"xadB34Afe"
+}
+```
+
+Returns success on successful password change.
+
+```json
+{
+  "message": "success"
+}
+```
+
 ### POST /user/home
 
 Requied headers:
@@ -283,4 +310,3 @@ Returns success on successful friend addition.
   "message": "success"
 }
 ```
-
