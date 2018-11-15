@@ -232,6 +232,24 @@ Returns last set home location.
 }
 ```
 
+### GET /community/friend/find/{usernamePart}
+
+Requied headers:
+
+```
+Content-Type: application/json
+Authorization: <jwttoken>
+```
+
+Searches for usernames containing given string (at least 3 characters, case insensitive).
+
+```json
+[
+  "testes",
+  "testestes"
+]
+```
+
 ### GET /community/ranking
 
 Requied headers:
