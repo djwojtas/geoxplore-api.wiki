@@ -300,7 +300,7 @@ Authorization: <jwttoken>
 Returns friend list. Can be sorted and paged:
 
 ```
-/community/firends?page=0&size=10&sort=username,DESC
+/community/friends?page=0&size=10&sort=username,DESC
 ```
 
 
