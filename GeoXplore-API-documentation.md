@@ -259,7 +259,11 @@ Content-Type: application/json
 Authorization: <jwttoken>
 ```
 
-Returns all user list with usernames, levels and number of opened chests.
+Returns all user list with usernames, levels and number of opened chests. Can be sorted and paged:
+
+```
+/community/ranking?page=0&size=10&sort=place,DESC
+```
 
 ```json
 [
@@ -293,7 +297,12 @@ Content-Type: application/json
 Authorization: <jwttoken>
 ```
 
-Returns friend list.
+Returns friend list. Can be sorted and paged:
+
+```
+/community/firends?page=0&size=10&sort=username,DESC
+```
+
 
 ```json
 [
